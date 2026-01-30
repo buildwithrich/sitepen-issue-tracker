@@ -1,0 +1,17 @@
+# Node / Angular
+/node_modules/
+/dist/
+/.angular/
+/.cache/
+/.npm/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# IDE
+/*.iml
+/.idea/

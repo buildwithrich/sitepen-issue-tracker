@@ -1,0 +1,13 @@
+# Maven / Java
+/target/
+/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+/.classpath
+/.project
+/.settings/
+/*.iml
+/.idea/
+
+# Logs
+*.log

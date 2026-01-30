@@ -1,0 +1,5 @@
+# Root only
+*.log
+.DS_Store
+.idea/
+.vscode/
